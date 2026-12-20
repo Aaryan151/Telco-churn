@@ -1,0 +1,22 @@
+{
+  "best_model": "LogisticRegression",
+  "cv_comparison": {
+    "LogisticRegression": {
+      "recall": 0.799,
+      "roc_auc": 0.845,
+      "f1": 0.634
+    },
+    "RandomForest": {
+      "recall": 0.573,
+      "roc_auc": 0.823,
+      "f1": 0.582
+    },
+    "HistGradientBoosting": {
+      "recall": 0.609,
+      "roc_auc": 0.834,
+      "f1": 0.61
+    }
+  },
+  "test_recall": 0.794,
+  "test_roc_auc": 0.84
+}
