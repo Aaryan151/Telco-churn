@@ -1,5 +1,7 @@
 # Telco Customer Churn Prediction
 
+![Dashboard](screenshot.png)
+
 An end-to-end machine learning project that predicts whether a telecom customer will leave (churn). The model is served through a FastAPI backend and a Streamlit web page.
 
 ## Results
